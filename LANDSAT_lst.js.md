@@ -24,4 +24,4 @@ The module uses Google Earth Engine functions and collections, which will need t
 
 The Landsat data is fetched based on the provided satellite id (L4, L5, L7, L8, L9), and the module has been updated over time to accommodate newer Landsat satellites like L9.
 
-[Back to Table of Contents](URL_of_main_ToC_page)
+[Back to Table of Contents](https://github.com/lunasilvestre/Landsat_SMW_LST/wiki)
