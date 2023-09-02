@@ -1,5 +1,5 @@
 ## Overview:
-Broadband emissivity computation using ASTER data
+Broadband emissivity computation using ASTER data.
 * ### Purpose: 
 This module computes broad-band emissivity from ASTER GED.
 * ### Functionality:
