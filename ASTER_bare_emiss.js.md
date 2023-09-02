@@ -1,4 +1,5 @@
 ## Overview:
+Bare ground emissivity computation using ASTER data.
 * ### Purpose:
 This module applies a vegetation cover correction to ASTER emissivity to obtain a bare ground emissivity component at each pixel.
 * ### Functionality:
