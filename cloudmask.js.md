@@ -1,4 +1,5 @@
 ## Overview:
+Cloud masking functions.
 * ### Purpose: 
 This module provides functions to mask clouds and cloud shadows using the Quality band of Landsat images.
 * ### Functionality:
