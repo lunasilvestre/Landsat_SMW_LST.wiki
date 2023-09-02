@@ -1,4 +1,5 @@
 ## Overview:
+Coefficients for the SMW algorithm.
 * ### Purpose: 
 This module provides coefficients for the Statistical Mono-Window (SMW) algorithm used to compute Land Surface Temperature (LST) for various Landsat satellites.
 * ### Functionality:
