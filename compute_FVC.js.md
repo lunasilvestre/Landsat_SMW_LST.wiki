@@ -1,5 +1,5 @@
 ## Overview:
-* ###Purpose: 
+* ### Purpose: 
 This module provides a function to compute the Fraction of Vegetation Cover (FVC) from NDVI values for Landsat images.
 * ### Functionality:
 1. '**Compute FVC**': The function '**addBand**' is designed to compute FVC values for a given Landsat image. It:
