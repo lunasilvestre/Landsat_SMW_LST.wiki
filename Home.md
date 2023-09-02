@@ -11,7 +11,7 @@ Welcome to the Landsat SMW LST Toolbox Wiki! This toolbox is a refactored Python
 * Brief overview of each module and its purpose.
 
 3. [Detailed Module Analysis](#)
-* [LANDSAT_lst.js](#): Main module for LST computation.
+* [LANDSAT_lst.js](https://github.com/lunasilvestre/Landsat_SMW_LST/wiki/LANDSAT_lst.js): Main module for LST computation.
 * [NCEP_TPW.js](#): Atmospheric water vapor data matching.
 * [cloudmask.js](#): Cloud masking functions.
 * [compute_NDVI.js](#): NDVI computation.
