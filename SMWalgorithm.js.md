@@ -1,4 +1,5 @@
 ## Overview:
+Core LST computation using the SMW algorithm
 * ### Purpose: 
 This module provides a function to compute the Land Surface Temperature (LST) using the Statistical Mono-Window (SMW) algorithm.
 * ### Functionality:
