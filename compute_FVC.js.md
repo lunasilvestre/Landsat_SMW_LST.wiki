@@ -1,4 +1,5 @@
 ## Overview:
+Fraction of Vegetation Cover computation.
 * ### Purpose: 
 This module provides a function to compute the Fraction of Vegetation Cover (FVC) from NDVI values for Landsat images.
 * ### Functionality:
