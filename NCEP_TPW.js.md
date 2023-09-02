@@ -13,7 +13,7 @@ The module provides a function addBand that:
 * Adds the TPW values and their respective bins as bands to the input image.
 * Returns the image with the added TPW bands.
 
-* ### Observations:
+## Observations:
 1. The module is focused on fetching and processing atmospheric water vapor data to match it with Landsat images.
 2. The module uses Google Earth Engine functions and collections, specifically the NCEP_RE/surface_wv dataset, which will need to be replaced or refactored for a Python-based framework.
 3. The TPW values are binned into specific ranges, which are likely used in the SMWalgorithm.js module for LST computation.
