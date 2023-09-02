@@ -1,4 +1,5 @@
 ## Overview:
+Surface emissivity computation.
 * ### Purpose: 
 This module provides a function to compute surface emissivity for Landsat images.
 * ### Functionality:
