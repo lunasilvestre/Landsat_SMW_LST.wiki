@@ -1,3 +1,5 @@
+# Landsat SMW LST Toolbox Wiki
+
 Welcome to the Landsat SMW LST Toolbox Wiki! This toolbox is a refactored Python-based framework that replicates the functionality of the original Google Earth Engine toolbox developed by Sofia Ermida. The aim of this wiki is to provide comprehensive documentation on the structure, functionality, and usage of the toolbox.
 
 ## Table of Contents
