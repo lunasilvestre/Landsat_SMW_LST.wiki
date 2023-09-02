@@ -1,4 +1,5 @@
 ## Overview:
+NDVI computation.
 * ### Purpose: 
 This module provides a function to compute the Normalized Difference Vegetation Index (NDVI) values for Landsat images.
 * ### Functionality:
