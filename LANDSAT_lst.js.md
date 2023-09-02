@@ -1,4 +1,5 @@
 ## Overview:
+Main module for LST computation.
 * ### Purpose: 
 This module is designed to compute Land Surface Temperature (LST) from the Landsat series of satellites using Google Earth Engine.
 
