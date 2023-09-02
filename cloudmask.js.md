@@ -2,14 +2,14 @@
 * ### Purpose: 
 This module provides functions to mask clouds and cloud shadows using the Quality band of Landsat images.
 * ### Functionality:
-1. Cloud Mask for TOA (Top of Atmosphere) Data: 
-The function `**toa**` is designed to mask clouds in TOA data. It:
+1. **Cloud Mask for TOA (Top of Atmosphere) Data**: 
+The function '**toa**' is designed to mask clouds in TOA data. It:
 * Selects the 'QA_PIXEL' band from the input image.
 * Uses bitwise operations to identify cloud pixels.
 * Updates the mask of the image to exclude cloud pixels.
 * Returns the cloud-masked image.
-2. Cloud Mask for SR (Surface Reflectance) Data: 
-The function `**sr**` is designed to mask clouds and cloud shadows in SR data. It:
+2. **Cloud Mask for SR (Surface Reflectance) Data**: 
+The function '**sr**' is designed to mask clouds and cloud shadows in SR data. It:
 * Selects the 'QA_PIXEL' band from the input image.
 * Uses bitwise operations to identify cloud and cloud shadow pixels.
 * Updates the mask of the image to exclude cloud and cloud shadow pixels.
