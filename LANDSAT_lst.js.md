@@ -20,7 +20,7 @@ The module provides a function collection that:
 * Computes the LST using the SMWalgorithm.js module.
 * Returns an image collection with the computed LST and other bands.
 
-### Observations:
+## Observations:
 1. The module is well-structured, with clear dependencies and a main function that orchestrates the LST computation process.
 2. The module uses Google Earth Engine functions and collections, which will need to be replaced or refactored for a Python-based framework.
 3. The Landsat data is fetched based on the provided satellite id (L4, L5, L7, L8, L9), and the module has been updated over time to accommodate newer Landsat satellites like L9.
