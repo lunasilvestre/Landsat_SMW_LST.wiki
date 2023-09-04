@@ -3,7 +3,7 @@ Core LST computation using the SMW algorithm
 * ### Purpose: 
 This module provides a function to compute the Land Surface Temperature (LST) using the Statistical Mono-Window (SMW) algorithm.
 * ### Functionality:
-1. **Compute LST using SMW Algorithm**: The function '**addBand is designed to compute LST values for a given Landsat image. It:
+1. **Compute LST using SMW Algorithm**: The function '**addBand**' is designed to compute LST values for a given Landsat image. It:
 * Takes in the Landsat satellite id ('**L4**', '**L5**', '**L7**', '**L8**', '**L9**') and an image as inputs.
 * Selects the appropriate coefficients for the SMW algorithm based on the satellite id.
 * Creates lookups for the algorithm coefficients using the Total Precipitable Water (TPW) bin position.
